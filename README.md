@@ -11,7 +11,6 @@ Sistema full-stack para gestionar solicitudes (tickets, trámites, requerimiento
 - ✅ Base de datos H2 embebida con consola web
 - ✅ Validación de datos con Spring Validation
 - ✅ Configuración CORS para desarrollo full-stack
-- ✅ Logging detallado con SLF4J
 
 ### Frontend (React)
 - ✅ Interfaz intuitiva con React 18
